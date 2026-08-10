@@ -1,0 +1,6 @@
+@telus_test_csharp_HostAddress = http://localhost:5264
+
+GET {{telus_test_csharp_HostAddress}}/api/quote
+Accept: application/json
+
+###
